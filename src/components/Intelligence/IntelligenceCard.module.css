@@ -1,0 +1,123 @@
+.card {
+    display: block;
+    padding: var(--space-5) 0;
+    border-bottom: 1px solid var(--border-subtle);
+    transition: background-color var(--transition-fast);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.card:hover {
+    background: var(--bg-secondary);
+    margin: 0 calc(-1 * var(--space-4));
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+}
+
+.card:last-child {
+    border-bottom: none;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.materialTag {
+    font-size: var(--text-micro);
+    font-weight: var(--font-medium);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+}
+
+.impact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}
+
+.bullish {
+    color: var(--bullish);
+    background: var(--bullish-bg);
+}
+
+.bearish {
+    color: var(--bearish);
+    background: var(--bearish-bg);
+}
+
+.neutral {
+    color: var(--neutral);
+    background: var(--bg-tertiary);
+}
+
+.time {
+    font-size: var(--text-micro);
+    color: var(--text-muted);
+    margin-left: auto;
+}
+
+.headline {
+    font-size: var(--text-subhead);
+    font-weight: var(--font-semibold);
+    line-height: var(--leading-snug);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.card:hover .headline {
+    color: var(--accent);
+}
+
+.insight {
+    font-size: var(--text-body);
+    line-height: var(--leading-normal);
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-1);
+}
+
+.region {
+    font-size: var(--text-caption);
+    color: var(--text-tertiary);
+}
+
+.readTime {
+    font-size: var(--text-caption);
+    color: var(--text-muted);
+}
+
+/* Compact variant for sidebars */
+.compact {
+    padding: var(--space-3) 0;
+}
+
+.compact .headline {
+    font-size: var(--text-body);
+    font-weight: var(--font-medium);
+}
+
+.compact .insight {
+    display: none;
+}
+
+.compact .footer {
+    display: none;
+}

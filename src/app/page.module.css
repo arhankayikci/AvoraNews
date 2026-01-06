@@ -1,0 +1,141 @@
+.main {
+    min-height: calc(100vh - var(--header-height) - var(--ticker-height));
+}
+
+/* Market Section - Full Width */
+.marketSection {
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    padding: var(--space-6) 0;
+}
+
+.marketContainer {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.marketHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+}
+
+.marketTitle {
+    font-size: var(--text-subhead);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.viewAllLink {
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    color: var(--accent);
+    text-decoration: none;
+    transition: opacity var(--transition-fast);
+}
+
+.viewAllLink:hover {
+    opacity: 0.8;
+}
+
+/* Main Container */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-8) var(--space-6);
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 260px 1fr 280px;
+    gap: var(--space-8);
+}
+
+/* Sidebars */
+.sidebarLeft,
+.sidebarRight {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.content {
+    min-width: 0;
+}
+
+/* Calculator Widget */
+.calcWidget {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+}
+
+.calcTitle {
+    font-size: var(--text-caption);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-4) 0;
+}
+
+.calcList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.calcItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    font-size: var(--text-caption);
+    color: var(--text-secondary);
+    text-decoration: none;
+    background: var(--bg-elevated);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.calcItem:hover {
+    color: var(--accent);
+    background: var(--accent-muted);
+}
+
+.calcIcon {
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .layout {
+        grid-template-columns: 1fr 280px;
+    }
+
+    .sidebarLeft {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebarRight {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: var(--space-4);
+    }
+
+    .marketContainer {
+        padding: 0 var(--space-4);
+    }
+}

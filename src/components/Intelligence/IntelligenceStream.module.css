@@ -1,0 +1,40 @@
+.stream {
+    animation: fadeIn var(--transition-slow) ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.title {
+    font-size: var(--text-micro);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    white-space: nowrap;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+}

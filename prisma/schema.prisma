@@ -1,0 +1,77 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL") // for Vercel Postgres
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  password      String
+  name          String?
+  company       String?
+  role          String    @default("user")
+  language      String    @default("tr")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  alerts        Alert[]
+  savedStories  SavedStory[]
+  watchlist     Watchlist[]
+}
+
+model Alert {
+  id          String   @id @default(cuid())
+  userId      String
+  material    String
+  targetPrice Float
+  direction   String   // "above" or "below"
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model SavedStory {
+  id        String   @id @default(cuid())
+  userId    String
+  storyId   String
+  savedAt   DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Watchlist {
+  id        String   @id @default(cuid())
+  userId    String
+  material  String
+  addedAt   DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model NewsItem {
+  id                  String   @id @default(cuid())
+  headline            String
+  headline_tr         String?
+  headline_zh         String?
+  summary             String?
+  summary_tr          String?
+  summary_zh          String?
+  content             String?
+  content_tr          String?
+  content_zh          String?
+  url                 String   @unique
+  source              String
+  imageUrl            String?
+  material            String?
+  category            String?
+  keywords            String?  // JSON array as string
+  meta_description_tr String?
+  meta_description_zh String?
+  publishedAt         DateTime
+  createdAt           DateTime @default(now())
+}

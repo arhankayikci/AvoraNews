@@ -1,0 +1,90 @@
+.ticker {
+    display: flex;
+    align-items: center;
+    height: var(--ticker-height);
+    background: var(--ticker-bg);
+    overflow: hidden;
+}
+
+.label {
+    flex-shrink: 0;
+    padding: 0 var(--space-4);
+    font-size: 0.625rem;
+    font-weight: var(--font-bold);
+    letter-spacing: 0.1em;
+    color: #c4a878;
+    background: rgba(196, 168, 120, 0.1);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    border-right: 1px solid rgba(196, 168, 120, 0.2);
+}
+
+.track {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.content {
+    display: flex;
+    white-space: nowrap;
+    animation: ticker 60s linear infinite;
+}
+
+.content.paused {
+    animation-play-state: paused;
+}
+
+@keyframes ticker {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 0 var(--space-6);
+    font-size: var(--text-micro);
+    color: var(--ticker-text);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.item:hover {
+    color: #c4a878;
+}
+
+.symbol {
+    font-size: 0.625rem;
+    font-weight: var(--font-bold);
+    color: #c4a878;
+    background: rgba(196, 168, 120, 0.15);
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-family: 'Courier New', monospace;
+}
+
+.headline {
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .label {
+        display: none;
+    }
+
+    .headline {
+        max-width: 200px;
+    }
+}

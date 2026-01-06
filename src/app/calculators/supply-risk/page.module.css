@@ -1,0 +1,172 @@
+.main {
+    min-height: 100vh;
+    padding: var(--space-12) 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 var(--space-8);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.icon {
+    color: var(--accent);
+    margin-bottom: var(--space-4);
+}
+
+.title {
+    font-size: var(--text-headline);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+    font-size: var(--text-body);
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+.calculator {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+}
+
+.inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.label {
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+}
+
+.select {
+    height: 48px;
+    padding: 0 var(--space-4);
+    font-size: var(--text-body);
+    color: var(--text-primary);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.scoreSection {
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--bg-elevated);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-8);
+}
+
+.scoreLabel {
+    font-size: var(--text-caption);
+    color: var(--text-muted);
+    margin-bottom: var(--space-2);
+}
+
+.score {
+    font-size: 4rem;
+    font-weight: var(--font-bold);
+    line-height: 1;
+    margin-bottom: var(--space-3);
+}
+
+.score.high {
+    color: var(--bearish);
+}
+
+.score.medium {
+    color: #c4a878;
+}
+
+.score.low {
+    color: var(--bullish);
+}
+
+.riskBadge {
+    display: inline-block;
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-caption);
+    font-weight: var(--font-semibold);
+    border-radius: var(--radius-md);
+}
+
+.riskBadge.high {
+    background: var(--bearish-bg);
+    color: var(--bearish);
+}
+
+.riskBadge.medium {
+    background: rgba(196, 168, 120, 0.15);
+    color: #c4a878;
+}
+
+.riskBadge.low {
+    background: var(--bullish-bg);
+    color: var(--bullish);
+}
+
+.factors {
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--border);
+}
+
+.factorsTitle {
+    font-size: var(--text-body);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-4) 0;
+}
+
+.factorRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    font-size: var(--text-caption);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-3);
+}
+
+.factorRow span:first-child {
+    width: 160px;
+    flex-shrink: 0;
+}
+
+.factorBar {
+    flex: 1;
+    height: 8px;
+    background: var(--bg-tertiary);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.factorFill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 4px;
+}
+
+.factorValue {
+    width: 30px;
+    text-align: right;
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}

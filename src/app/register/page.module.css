@@ -1,0 +1,202 @@
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Left Panel */
+.left {
+    width: 45%;
+    background: linear-gradient(135deg, #2d2a26 0%, #1a1816 100%);
+    padding: var(--space-12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: var(--font-bold);
+    color: #fff;
+    text-decoration: none;
+}
+
+.benefits {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.benefitsTitle {
+    font-size: var(--text-subhead);
+    font-weight: var(--font-semibold);
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0 0 var(--space-6) 0;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.benefitsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.benefitItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: var(--text-subhead);
+    color: #fff;
+}
+
+.checkIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background: rgba(196, 168, 120, 0.2);
+    color: #c4a878;
+    border-radius: 50%;
+    font-size: 0.75rem;
+}
+
+.tagline {
+    font-size: var(--text-headline);
+    font-weight: var(--font-light);
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0;
+    line-height: var(--leading-relaxed);
+}
+
+/* Right Panel */
+.right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-12);
+    background: var(--bg-primary);
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 400px;
+}
+
+.title {
+    font-size: var(--text-headline);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+    font-size: var(--text-caption);
+    color: var(--text-tertiary);
+    margin: 0 0 var(--space-8) 0;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.label {
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+}
+
+.input {
+    height: 48px;
+    padding: 0 var(--space-4);
+    font-size: var(--text-body);
+    color: var(--text-primary);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-muted);
+}
+
+.input::placeholder {
+    color: var(--text-muted);
+}
+
+.submitBtn {
+    width: 100%;
+    height: 52px;
+    font-size: var(--text-body);
+    font-weight: var(--font-semibold);
+    color: #1a1816;
+    background: #c4a878;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    margin-top: var(--space-2);
+}
+
+.submitBtn:hover {
+    background: #d4b888;
+}
+
+.signInText {
+    font-size: var(--text-caption);
+    color: var(--text-tertiary);
+    text-align: center;
+    margin: var(--space-6) 0 0 0;
+}
+
+.signInLink {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: var(--font-medium);
+}
+
+.signInLink:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .page {
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+        padding: var(--space-8);
+    }
+
+    .benefits {
+        display: none;
+    }
+
+    .tagline {
+        display: none;
+    }
+
+    .right {
+        padding: var(--space-8);
+    }
+}

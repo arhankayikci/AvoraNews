@@ -1,0 +1,106 @@
+.widget {
+    padding: var(--space-5);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+.icon {
+    color: var(--accent);
+}
+
+.title {
+    font-size: var(--text-micro);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    margin: 0;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    counter-reset: none;
+}
+
+.item {
+    display: flex;
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--border-subtle);
+    text-decoration: none;
+    transition: all var(--transition-fast);
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item:hover .headline {
+    color: var(--accent);
+}
+
+.rank {
+    flex-shrink: 0;
+    font-size: var(--text-headline);
+    font-weight: var(--font-bold);
+    color: var(--bg-tertiary);
+    line-height: 1;
+    width: 28px;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.headline {
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    line-height: var(--leading-normal);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-1) 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.item:hover .headline {
+    color: var(--accent);
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.symbol {
+    font-family: 'Courier New', monospace;
+    font-size: 0.6rem;
+    font-weight: var(--font-bold);
+    color: var(--accent);
+    background: var(--accent-muted);
+    padding: 2px 4px;
+    border-radius: 2px;
+}
+
+.material {
+    font-size: var(--text-micro);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+}
+
+.views::before {
+    content: '•';
+    margin-right: var(--space-2);
+    opacity: 0.5;
+}

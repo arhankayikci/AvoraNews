@@ -1,0 +1,160 @@
+.main {
+    min-height: 100vh;
+    padding: var(--space-12) 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 var(--space-8);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.icon {
+    color: var(--accent);
+    margin-bottom: var(--space-4);
+}
+
+.title {
+    font-size: var(--text-headline);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+    font-size: var(--text-body);
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+.calculator {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    margin-bottom: var(--space-8);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.label {
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+}
+
+.select,
+.input {
+    height: 48px;
+    padding: 0 var(--space-4);
+    font-size: var(--text-body);
+    color: var(--text-primary);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.toggleGroup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2);
+}
+
+.toggleBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.toggleBtn.active {
+    color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent-muted);
+}
+
+.comparison {
+    padding: var(--space-5);
+    background: var(--bg-elevated);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-6);
+}
+
+.compRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--text-caption);
+    color: var(--text-secondary);
+    padding: var(--space-2) 0;
+}
+
+.compRow.diffRow {
+    border-top: 1px solid var(--border);
+    margin-top: var(--space-2);
+    padding-top: var(--space-3);
+}
+
+.priceValue {
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}
+
+.diffValue {
+    font-weight: var(--font-bold);
+}
+
+.diffValue.positive {
+    color: var(--bullish);
+}
+
+.diffValue.negative {
+    color: var(--bearish);
+}
+
+.createBtn {
+    width: 100%;
+    height: 52px;
+    font-size: var(--text-body);
+    font-weight: var(--font-semibold);
+    color: #1a1816;
+    background: #c4a878;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.createBtn:hover {
+    background: #d4b888;
+}
+
+.note {
+    font-size: var(--text-micro);
+    color: var(--text-muted);
+    text-align: center;
+    margin: var(--space-4) 0 0 0;
+}
